@@ -1,5 +1,6 @@
 from django.shortcuts import render
 
 def home_page(request):
-    render(request, "home.html", {})
-    
+    return render(request, "home.html", {
+        'title': 'Revolution Idle Guides'
+    })
