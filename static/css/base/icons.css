@@ -1,24 +1,56 @@
 .icon-link {
-    width: 42px;
-    height: 42px;
+    width: 128px;
+    height: 128px;
     display: flex;
     align-items: center;
     justify-content: center;
-    border: 1px solid var(--border);
+    flex-direction: column;
+    border: 5px solid var(--border);
     border-radius: 50%;
-    background: rgba(255, 255, 255, 0.03);
+    background: rgba(0, 0, 0, 1);
+    font-size: 0.8em;
     color: var(--text-secondary);
     transition: var(--transition);
+    /* position: relative; */
+    /* overflow: hidden; */
 }
 
 .icon-link:hover {
-    background: rgba(138, 43, 226, 0.10);
+    background: rgba(0, 0, 0, 0.65);
     color: var(--text-primary);
-    box-shadow: 0 0 20px var(--accent-glow);
+    /* box-shadow: 0 0 20px var(--accent-glow); */
+    /* transform: scale(1.12); */
 }
 
 .icon-link svg {
-    width: 20px;
-    height: 20px;
+    width: 64px;
+    height: 64px;
     stroke: currentColor;
+    /* transition: var(--transition);
+    position: relative;
+    z-index: 2; */
+}
+
+.coming-soon .icon-link {
+    width: 128px;
+    height: 128px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    border: 5px solid var(--border);
+    border-radius: 50%;
+    background: rgba(255, 0, 0, 0.3);
+    font-size: 0.8em;
+    color: var(--text-secondary);
+    transition: var(--transition);
+    /* position: relative; */
+    /* overflow: hidden; */
+}
+
+.coming-soon .icon-link:hover {
+    background: rgba(255, 0, 0, 0.65);
+    color: var(--text-primary);
+    /* box-shadow: 0 0 20px var(--accent-glow); */
+    /* transform: scale(1.12); */
 }

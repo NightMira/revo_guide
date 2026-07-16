@@ -3,8 +3,8 @@
 
 :root {
     --font-main: 'Balsamiq Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-    --bg-primary: #0a0a0f;
-    --bg-secondary: rgba(17, 17, 26, 0.88);
+    --bg-primary: #272727;
+    --bg-secondary: #4C4C4C;
     --bg-tertiary: rgba(26, 26, 46, 0.92);
 
     --text-primary: #ffffff;
@@ -37,7 +37,6 @@
 
 html,
 body {
-    font-family: var(--font-main);
     display: block;
     min-height: -webkit-fill-available;
     overscroll-behavior: none;
@@ -47,7 +46,7 @@ body {
 }
 
 body {
-    font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-family: var(--font-main);
     background: 
         radial-gradient(circle at 20% 20%, rgba(138, 43, 226, 0.10), transparent 40%),
         radial-gradient(circle at 80% 10%, rgba(0, 123, 255, 0.08), transparent 35%),

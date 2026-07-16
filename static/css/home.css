@@ -1,0 +1,38 @@
+.game_name {
+    background: linear-gradient(
+        90deg,
+        #ff0000, #ff7f00, #ffff00, 
+        #00ff00, #00ffff, #0000ff, #8a2be2
+    );
+    background-size: 400% 400%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    animation: rainbow 6s linear infinite;
+    font-weight: 700;
+}
+
+@keyframes rainbow {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+    
+}
+
+.home-begin .icon-link:hover {
+    box-shadow: 0 0 40px #F6F6F6,
+                0 0 20px #616060;
+}
+
+.home-infinity .icon-link:hover {
+    box-shadow: 0 0 20px #71117A,
+                 0 0 40px #9A00A8;
+}
+
+.home-eternity .icon-link:hover {}
+.home-unity .icon-link:hover {}
+.home-minerals .icon-link:hover {}
+.home-tarot .icon-link:hover {}
+.home-plague .icon-link:hover {}
+.home-achievement .icon-link:hover {}
+.home-macros .icon-link:hover {}

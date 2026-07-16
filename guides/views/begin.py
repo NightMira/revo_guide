@@ -1,13 +1,21 @@
 from django.shortcuts import render
 
 def begin__main(request):
-    render(request, "begin/main.html", {})
+    return render(request, "begin/main.html", {
+        'title': 'Revolution Idle Guides'
+    })
 
 def begin__prestige(request):
-    render(request, "begin/prestige.html", {})
+    return render(request, "begin/prestige.html", {
+        'title': 'Revolution Idle Guides'
+    })
 
 def begin__ascention(request):
-    render(request, "begin/ascention.html")
+    return render(request, "begin/ascention.html", {
+        'title': 'Revolution Idle Guides'
+    })
 
 def begin__way_to_infinity(request):
-    render(request, "begin/infinity.html")
+    return render(request, "begin/infinity.html", {
+        'title': 'Revolution Idle Guides'
+    })
