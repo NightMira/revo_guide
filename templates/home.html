@@ -3,14 +3,14 @@
 {% block content %}
 <div class="page">
 	<div class="card">
-		<header class="empty-state">
+		<div class="card-header empty-state">
 			<h3>Главное меню</h3>
 			<br>
 			<p>Гайды по <span class="game_name">REVOLUTION IDLE</span> </p>
-		</header>
-		<div class="guides-grid menu">
+		</div>
+		<div class="menu">
 			<div class="home-begin">
-				<a href="{% url 'home' %}" class="icon-link " title="Начало">
+				<a href="{% url 'begin__main' %}" class="icon-link " title="Начало">
 					<svg width="124" height="124" viewBox="0 0 124 124" fill="none" xmlns="http://www.w3.org/2000/svg">
 						<g filter="url(#filter0_d_2798_5122)">
 							<path d="M61.688 102.376C54.6907 102.376 48.12 101.053 41.976 98.408C35.9173 95.848 30.5413 92.264 25.848 87.656C21.24 82.9627 17.6133 77.544 14.968 71.4C12.3227 65.256 11 58.6853 11 51.688C11 44.6907 12.3227 38.12 14.968 31.976C17.6133 25.832 21.24 20.456 25.848 15.848C30.5413 11.1547 35.9173 7.528 41.976 4.96799C48.12 2.32266 54.6907 1 61.688 1C68.6853 1 75.256 2.32266 81.4 4.96799C87.544 7.528 92.92 11.1547 97.528 15.848C102.221 20.456 105.848 25.832 108.408 31.976C111.053 38.12 112.376 44.6907 112.376 51.688C112.376 58.6853 111.053 65.256 108.408 71.4C105.848 77.544 102.221 82.9627 97.528 87.656C92.92 92.264 87.544 95.848 81.4 98.408C75.256 101.053 68.6853 102.376 61.688 102.376ZM61.688 93.544C67.4907 93.544 72.9093 92.4773 77.944 90.344C82.9787 88.1253 87.416 85.096 91.256 81.256C95.096 77.416 98.0827 72.9787 100.216 67.944C102.435 62.9093 103.544 57.4907 103.544 51.688C103.544 45.8853 102.435 40.4667 100.216 35.432C98.0827 30.3973 95.096 25.96 91.256 22.12C87.416 18.28 82.9787 15.2933 77.944 13.16C72.9093 10.9413 67.4907 9.832 61.688 9.832C55.8853 9.832 50.4667 10.9413 45.432 13.16C40.3973 15.2933 35.96 18.28 32.12 22.12C28.28 25.96 25.2507 30.3973 23.032 35.432C20.8987 40.4667 19.832 45.8853 19.832 51.688C19.832 57.4907 20.8987 62.9093 23.032 67.944C25.2507 72.9787 28.28 77.416 32.12 81.256C35.96 85.096 40.3973 88.1253 45.432 90.344C50.4667 92.4773 55.8853 93.544 61.688 93.544ZM61.688 77.928C56.9093 77.928 52.5147 76.776 48.504 74.472C44.4933 72.0827 41.2933 68.8827 38.904 64.872C36.6 60.8613 35.448 56.4667 35.448 51.688C35.448 46.824 36.6 42.4293 38.904 38.504C41.2933 34.4933 44.4933 31.336 48.504 29.032C52.5147 26.6427 56.9093 25.448 61.688 25.448C66.552 25.448 70.9467 26.6427 74.872 29.032C78.8827 31.336 82.04 34.4933 84.344 38.504C86.7333 42.4293 87.928 46.824 87.928 51.688C87.928 56.4667 86.7333 60.8613 84.344 64.872C82.04 68.8827 78.8827 72.0827 74.872 74.472C70.9467 76.776 66.552 77.928 61.688 77.928Z" fill="url(#paint0_linear_2798_5122)"/>
@@ -36,7 +36,7 @@
 					<p>Начало</p>
 				</a>
 			</div>
-			<div class="home-infinity coming-soon">
+			<div class="home-infinity">
 				<a href="{% url 'home' %}" class="icon-link" title="Бесконечность">
 					<svg xmlns="http://www.w3.org/2000/svg" width="118" height="61" viewBox="0 0 118 61" fill="none">
 						<g filter="url(#filter0_d_2798_5134)">
@@ -210,14 +210,9 @@
 				</a>
 			</div>
 
-			<div class="home-plague coming-soon">
+			<div class="home-plague ">
 				<a href="#" class="icon-link" title="Чума">
-					<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
-						<g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5">
-							<path d="M18.01 7.49L19.5 6m1 7.5a8.5 8.5 0 1 1-17 0a8.5 8.5 0 0 1 17 0"/>
-							<path d="M12 19a5.5 5.5 0 1 1 0-11m2.5-6h-5M12 13.5l3.5-3.5"/>
-						</g>
-					</svg>
+					<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M29.2 16.5a10.25 10.25 0 0 0-10.4 0M14 24.6c.07 4.31 1.93 7.45 5.3 9.3m9.5 0a10 10 0 0 0 5.2-9.3l-2.5.5"/><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M25.4 26.8a2.3 2.3 0 0 1-3 0l-.95.58a8 8 0 0 1-7.3 11.27A8 8 0 0 1 8.5 36.4A11.1 11.1 0 0 0 24 37.51a11 11 0 0 0 7.15 2.64a10.91 10.91 0 0 0 8.35-3.75a7.9 7.9 0 0 1-5.65 2.25a8 8 0 0 1-8-8a7.9 7.9 0 0 1 .66-3.19Zm2-.9a8 8 0 0 1 14.44 4.75a7 7 0 0 1-.2 1.65a10.2 10.2 0 0 0 .5-3.15a11 11 0 0 0-7.42-10.4a11 11 0 0 0 .17-1.9a11.19 11.19 0 0 0-8.08-10.8a8.33 8.33 0 0 1 5.23 7.75a8 8 0 0 1-7.25 8v1.3a2.32 2.32 0 0 1 1.35 2.3Zm-5.76-.6A2.23 2.23 0 0 1 23.1 23v-1.3a7.85 7.85 0 0 1-7-7.95A8 8 0 0 1 22 6a11 11 0 0 0-9.1 10.8a11 11 0 0 0 .18 2a11 11 0 0 0-7.23 10.3a9.9 9.9 0 0 0 .45 3.15a6.6 6.6 0 0 1-.15-1.65a8 8 0 0 1 14.42-4.8Z"/></svg>
 					<p>Чума</p>
 				</a>
 			</div>
@@ -251,29 +246,24 @@
 			</a>
 			</div>
 			
-			<div class="home-macros coming-soon">
+			<div class="home-help coming-soon">
 				<a href="{% url 'home' %}" class="icon-link" title="Макросы">
-					<svg xmlns="http://www.w3.org/2000/svg" width="85" height="97" viewBox="0 0 85 97" fill="none">
-						<g filter="url(#filter0_d_4082_320)">
-							<path d="M4 20.7073L41.3226 0L81 20.7073L41.3226 41.7611L4 20.7073Z" fill="#E19D2F"/>
-							<path d="M4 28.8189L37.6471 47.5851V89L4 66.3512V28.8189Z" fill="#E19D2F"/>
-							<path d="M80.3529 28.8189L46.7059 47.5851V89L80.3529 66.3512V28.8189Z" fill="#E19D2F"/>
-							<path d="M37.1475 47.8779V88.0605L4.5 66.085V29.6699L37.1475 47.8779ZM79.8525 66.085L47.2061 88.0596V47.8779L79.8525 29.6699V66.085ZM79.9258 20.71L41.3301 41.1904L5.02441 20.71L41.3291 0.567383L79.9258 20.71Z" stroke="black"/>
+					<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+						<g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5">
+							<path d="M18.01 7.49L19.5 6m1 7.5a8.5 8.5 0 1 1-17 0a8.5 8.5 0 0 1 17 0"/>
+							<path d="M12 19a5.5 5.5 0 1 1 0-11m2.5-6h-5M12 13.5l3.5-3.5"/>
 						</g>
-						<defs>
-							<filter id="filter0_d_4082_320" x="0" y="0" width="85" height="97" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
-								<feFlood flood-opacity="0" result="BackgroundImageFix"/>
-								<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
-								<feOffset dy="4"/>
-								<feGaussianBlur stdDeviation="2"/>
-								<feComposite in2="hardAlpha" operator="out"/>
-								<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
-								<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_4082_320"/>
-								<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_4082_320" result="shape"/>
-							</filter>
-						</defs>
 					</svg>
-				<p>Макросы</p>
+				<p>Справка</p>
+				</a>
+			</div>
+
+			<div class="home-authors coming-soon">
+				<a href="{% url 'home' %}" class="icon-link" title="Макросы">
+					<svg xmlns="http://www.w3.org/2000/svg" width="88" height="88" viewBox="0 0 88 88" fill="none">
+						<path d="M4.4 61.6H8.8V13.2C8.8 5.94 14.74 0 22 0H74.8C82.06 0 88 5.94 88 13.2V26.4C88 28.82 86.02 30.8 83.6 30.8H70.4V74.8C70.4 82.06 64.46 88 57.2 88H13.2C5.93999 88 0 82.06 0 74.8V66C0 63.58 1.98 61.6 4.4 61.6ZM79.2 22V13.2C79.2 10.78 77.22 8.8 74.8 8.8C72.38 8.8 70.4 10.78 70.4 13.2V22H79.2ZM52.8 66V74.8C52.8 77.22 54.78 79.2 57.2 79.2C59.62 79.2 61.6 77.22 61.6 74.8V13.2C61.6 11.66 61.908 10.164 62.392 8.8H22C19.58 8.8 17.6 10.78 17.6 13.2V61.6H48.4C50.82 61.6 52.8 63.58 52.8 66ZM8.8 74.8C8.8 77.22 10.78 79.2 13.2 79.2H44.748C44.2507 77.7864 43.9978 76.2985 44 74.8V70.4H8.8V74.8Z" fill="black"/>
+					</svg>
+				<p>Авторы</p>
 				</a>
 			</div>
 		</div>

@@ -1,0 +1,68 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="page">
+	<div class="card">
+		<div class="card-header">
+            <div class="header-actions">
+                <a href="{% url 'begin__main' %}" title="Назад">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 87 94" fill="none">
+                        <g filter="url(#filter0_d_4134_1860)">
+                            <path d="M4 43C4 31.5957 8.1616 20.6585 15.5693 12.5944C22.977 4.53034 33.0239 0 43.5 0C48.6872 0 53.8236 1.11223 58.616 3.27318C63.4084 5.43413 67.7628 8.60149 71.4307 12.5944C75.0986 16.5873 78.0082 21.3276 79.9932 26.5446C81.9783 31.7616 83 37.3532 83 43C83 54.4043 78.8384 65.3415 71.4307 73.4056C64.023 81.4697 53.9761 86 43.5 86C38.3128 86 33.1764 84.8878 28.384 82.7268C23.5916 80.5659 19.2372 77.3985 15.5693 73.4056C8.1616 65.3415 4 54.4043 4 43ZM67.2 38.7H35.6L49.425 23.65L43.816 17.544L20.432 43L43.816 68.456L49.425 62.35L35.6 47.3H67.2V38.7Z" fill="url(#paint0_linear_4134_1860)"/>
+                            <path d="M43.5 0.5C48.6152 0.5 53.6816 1.59642 58.4102 3.72852C63.1389 5.8608 67.4388 8.98789 71.0625 12.9326C74.6862 16.8774 77.5632 21.5632 79.5264 26.7227C81.4895 31.8821 82.5 37.4133 82.5 43C82.5 54.2848 78.3816 65.0997 71.0625 73.0674C63.7447 81.0336 53.8291 85.5 43.5 85.5C38.3848 85.5 33.3184 84.4036 28.5898 82.2715C23.8611 80.1392 19.5611 77.0121 15.9375 73.0674C8.61836 65.0997 4.5 54.2848 4.5 43C4.5 31.7152 8.61836 20.9003 15.9375 12.9326C23.2553 4.96638 33.1709 0.5 43.5 0.5ZM43.4482 17.2061L20.0635 42.6621L19.7529 43L20.0635 43.3379L43.4482 68.7939L43.8164 69.1953L44.1846 68.7939L49.793 62.6885L50.1035 62.3496L49.793 62.0117L36.7373 47.7998H67.7002V38.2002H36.7373L49.793 23.9883L50.1035 23.6504L49.793 23.3115L44.1846 17.2061L43.8164 16.8047L43.4482 17.2061Z" stroke="black"/>
+                        </g>
+                        <defs>
+                            <filter id="filter0_d_4134_1860" x="0" y="0" width="87" height="94" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                                <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+                                <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+                                <feOffset dy="4"/>
+                                <feGaussianBlur stdDeviation="2"/>
+                                <feComposite in2="hardAlpha" operator="out"/>
+                                <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
+                                <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_4134_1860"/>
+                                <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_4134_1860" result="shape"/>
+                            </filter>
+                            <linearGradient id="paint0_linear_4134_1860" x1="43.5" y1="0" x2="43.5" y2="86" gradientUnits="userSpaceOnUse">
+                                <stop stop-color="#CBCACA"/>
+                                <stop offset="0.701923" stop-color="#7E7E7E"/>
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                </a>
+                <a href="{% url 'home' %}" title="На главную">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+                        <polyline points="9 22 9 12 15 12 15 22"/>
+                    </svg>
+                </a>
+            </div>
+            <div class="empty-state">
+                <h3>Начало</h3>
+                <br>
+                <p><h4 class="game_name">Вознесение</h4></p>
+            </div>
+		</div>
+        <div class="begin__ascention">
+            <div class="begin__ascention-hdr">
+                <h3>Появляется, когда цвет достигает максимального уровня</h3>
+            </div>
+            <div class="begin__ascention-content">
+                <div class="text-1">
+                    <p>После активации:</p>
+                    <ul>
+                        <li>Цвет получает +10 к макс. уровню</li>
+                        <li>Оборот круга даёт x10 прироста множителя этого цвета</li>
+                        <li>Уровни цвета сбрасываются до 5, соответственно, снижается оборот круга</li>
+                    </ul>
+                </div>
+                <div class="text-2">
+                    <p>Активируй вознесение только тогда, когда уверен, что сможешь улучшить этот цвет хотя бы 5+ раз, чтобы вернуть оптимальный доход</p>
+                </div>
+                <div class="img-1">
+                    <img src="media/begin_ascention.png" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,39 @@
+.begin__ascention {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: #000000 2px solid;
+    padding: 20px;
+    border-radius: var(--radius-lg);
+    background-color: var(--bg-tertiary);
+}
+
+.begin__ascention-hdr {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    border-bottom: 2px #949494 solid;
+    margin-top: 25px;
+    margin-bottom: 40px;
+    padding-bottom: 10px;
+}
+
+.begin__ascention-content {
+    display: flex;
+    gap: 10px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.begin__ascention-content .text-1 {
+    flex: 5;
+}
+.begin__ascention-content .text-2 {
+    flex: 4;
+}
+
+.begin__ascention-content .img-1 {
+    flex: 2;
+}

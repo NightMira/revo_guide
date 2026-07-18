@@ -1,0 +1,23 @@
+.begin__infinity {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: #000000 2px solid;
+    padding: 20px;
+    border-radius: var(--radius-lg);
+    background-color: var(--bg-tertiary);
+}
+
+.begin__infinity-content {
+    gap: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.begin__infinity-content .img-1 img{
+    /* object-fit: contain;
+    width: 638px;
+    height: auto;
+    padding: 10px; */
+}
